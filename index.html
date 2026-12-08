@@ -67,7 +67,7 @@ footer{text-align:center;color:#8a94aa;font-size:11px;padding:24px 10px 0}
 <body>
 <div class="top"><div class="brand"><span class="brand-mark">🧬</span> BIOKIMIA BIOMEDIK 4</div><small>MEDIA EVALUASI PRAKTIKUM</small></div>
 <main class="wrap">
-<section class="hero"><div class="hero-content"><span class="eyebrow">Praktikum 3 · Sistem Endokrin</span><h1>Endocrine <span>Challenge</span></h1><p>Uji pemahaman tentang regulasi glukosa darah, kerja insulin dan glukagon, serta interpretasi pemeriksaan glukosa puasa dan setelah makan.</p><div class="meta"><span>✦ 20 soal pilihan ganda</span><span>◷ 20 menit</span><span>⌁ 3 tingkat kesulitan</span></div></div></section>
+<section class="hero"><div class="hero-content"><span class="eyebrow">Praktikum 3 · Sistem Endokrin</span><h1>Endocrine <span>Challenge</span></h1><p>Uji pemahaman tentang regulasi glukosa darah, kerja insulin dan glukagon, serta interpretasi pemeriksaan glukosa puasa dan setelah makan.</p><div class="meta"><span>✦ 20 soal pilihan ganda</span><span>◷ 5 menit</span><span>⌁ 3 tingkat kesulitan</span></div></div></section>
 <section class="grid">
 <div class="info"><div class="ico">🌱</div><b>Easy · Dasar</b><p>Konsep hormon, organ endokrin, dan fungsi utama insulin serta glukagon.</p></div>
 <div class="info"><div class="ico">⚡</div><b>Medium · Aplikasi</b><p>Respons metabolik setelah makan dan saat puasa serta interpretasi hasil pemeriksaan.</p></div>
@@ -99,11 +99,11 @@ footer{text-align:center;color:#8a94aa;font-size:11px;padding:24px 10px 0}
 \n<section class="panel gate-hidden" id="quizPanel">
 <div class="panel-head"><h2>📝 Kuis Praktikum</h2><span class="muted" style="font-size:12px">Satu jawaban terbaik untuk setiap soal</span></div>
 <div class="start-area" id="intro">
-<div><h3>Siap menguji pemahaman?</h3><p>Kerjakan 20 soal secara berurutan atau gunakan nomor soal di panel navigasi. Jawaban dapat diubah selama waktu masih tersedia. Pembahasan ditampilkan setelah kuis dikumpulkan.</p><div class="rules"><span>⏱️ <span>Waktu pengerjaan: <b>20 menit</b> (otomatis selesai saat waktu habis).</span></span><span>📊 <span>Progress dan status setiap soal dipantau secara real-time.</span></span><span>🎯 <span>Komposisi: 7 easy, 7 medium, dan 6 hard.</span></span><span>📚 <span>Hasil akhir dilengkapi skor dan pembahasan jawaban.</span></span></div><br><button class="btn primary" id="startBtn">Mulai kuis →</button></div>
+<div><h3>Siap menguji pemahaman?</h3><p>Kerjakan 20 soal secara berurutan atau gunakan nomor soal di panel navigasi. Jawaban dapat diubah selama waktu masih tersedia. Pembahasan ditampilkan setelah kuis dikumpulkan.</p><div class="rules"><span>⏱️ <span>Waktu pengerjaan: <b>5 menit</b> untuk setiap percobaan kuis (otomatis selesai saat waktu habis).</span></span><span>📊 <span>Progress dan status setiap soal dipantau secara real-time.</span></span><span>🎯 <span>Komposisi: 7 easy, 7 medium, dan 6 hard.</span></span><span>📚 <span>Hasil akhir dilengkapi skor dan pembahasan jawaban.</span></span></div><br><button class="btn primary" id="startBtn">Mulai kuis →</button></div>
 <div class="start-visual"><div class="big">🩸</div><strong>Glucose Regulation</strong><small>Insulin · Glucagon · Glycemic control</small></div>
 </div>
 <div class="quiz" id="quiz">
-<div class="quiz-top"><div class="quiz-stats"><span class="stat" id="progressText">Soal 1 dari 20</span><span class="timer" id="timer">20:00</span><span class="stat" id="answeredText">Terjawab 0/20</span></div><div class="track"><span id="progressBar"></span></div></div>
+<div class="quiz-top"><div class="quiz-stats"><span class="stat" id="progressText">Soal 1 dari 20</span><span class="timer" id="timer">05:00</span><span class="stat" id="answeredText">Terjawab 0/20</span></div><div class="track"><span id="progressBar"></span></div></div>
 <div class="quiz-body"><div class="question"><div><span class="question-count" id="qCount">QUESTION 01</span><span class="level easy" id="level">EASY</span></div><h3 id="qText"></h3><div class="options" id="options"></div><div class="q-actions"><button class="btn secondary" id="prevBtn">← Sebelumnya</button><div class="right"><button class="btn secondary" id="nextBtn">Berikutnya →</button><button class="btn primary" id="finishBtn">Selesaikan kuis</button></div></div></div>
 <aside class="side"><h4>Navigasi soal</h4><div class="palette" id="palette"></div><div class="legend"><span><i class="dot current"></i> Sedang dibuka</span><span><i class="dot"></i> Sudah dijawab</span><span><i class="dot empty"></i> Belum dijawab</span></div></aside></div>
 </div>
@@ -134,7 +134,7 @@ const questions=[
 {l:'hard',q:'Seorang individu memiliki FPG 118 mg/dL dan HbA1c 6,1%. Pernyataan paling tepat berdasarkan ambang ADA untuk orang dewasa nonhamil adalah …',o:['Kedua hasil berada dalam rentang prediabetes','Kedua hasil memastikan diabetes','FPG normal dan HbA1c diabetes','Keduanya menunjukkan hipoglikemia'],a:0,e:'FPG 100–125 mg/dL dan HbA1c 5,7–6,4% termasuk rentang prediabetes menurut ADA. Interpretasi tetap harus mempertimbangkan kondisi klinis dan faktor yang memengaruhi HbA1c.'},
 {l:'hard',q:'Mengapa hasil glukosa 2 jam setelah makan campuran tidak dapat digunakan begitu saja untuk menetapkan diagnosis diabetes menggunakan ambang OGTT 2 jam ≥200 mg/dL?',o:['Ambang tersebut berlaku untuk protokol OGTT terstandar, bukan sembarang makanan','Glukosa setelah makan selalu lebih rendah dari OGTT','Pemeriksaan postprandial tidak memiliki nilai fisiologis','OGTT hanya mengukur insulin'],a:0,e:'Kriteria diagnostik 2-hour plasma glucose ≥200 mg/dL merujuk pada 2-hour 75-g OGTT dengan protokol terstandar. Hasil setelah makanan biasa berguna untuk pemantauan konteks tertentu, tetapi tidak identik dengan tes diagnostik OGTT.'}
 ];
-let current=0,answers=Array(questions.length).fill(null),seconds=20*60,clock=null,finished=false;
+let current=0,answers=Array(questions.length).fill(null),seconds=5*60,clock=null,finished=false;
 const $=id=>document.getElementById(id);
 function start(){ $('intro').style.display='none';$('quiz').style.display='block';render();clock=setInterval(()=>{seconds--;updateTimer();if(seconds<=0)finish(true)},1000);if(window.gtag)gtag('event','quiz_start',{quiz_name:'Praktikum 3 Sistem Endokrin'});}
 function updateTimer(){let m=Math.floor(seconds/60),s=seconds%60;$('timer').textContent=String(m).padStart(2,'0')+':'+String(s).padStart(2,'0');$('timer').classList.toggle('warning',seconds<=120);}
@@ -212,4 +212,5 @@ function resetVideoProgress(){
 }
 renderEpisodeProgress();
 </script>
-\n</body></html>
+<script src="https://www.youtube.com/iframe_api"></script>
+</body></html>
