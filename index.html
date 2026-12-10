@@ -116,19 +116,55 @@ footer{text-align:center;color:#8a94aa;font-size:11px;padding:24px 10px 0}
 .educator-program{color:#25234b;font-weight:900}
 .educator-caption{color:#4b526b;font-weight:600}
 
+
+/* Continuous vertical-roll reveal for the Educator Program signature */
+.educator-banner{perspective:900px}
+.educator-roll-stage{width:100%;display:grid;place-items:center;transform-style:preserve-3d;overflow:visible}
+.educator-roll-content{
+  width:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;
+  transform-origin:50% 50%;
+  backface-visibility:hidden;
+  animation:educatorVerticalRoll 6.4s cubic-bezier(.6,0,.25,1) infinite;
+}
+.educator-powered{animation:educatorLabelGlow 6.4s ease-in-out infinite}
+.educator-wordmark{animation:educatorMarkFlash 6.4s ease-in-out infinite}
+.educator-program{animation:educatorLabelGlow 6.4s ease-in-out infinite;animation-delay:.08s}
+.educator-caption{animation:educatorLabelGlow 6.4s ease-in-out infinite;animation-delay:.16s}
+@keyframes educatorVerticalRoll{
+  0%,5%{opacity:0;transform:rotateX(-78deg) translateY(24px) scale(.94);filter:blur(5px)}
+  15%,78%{opacity:1;transform:rotateX(0deg) translateY(0) scale(1);filter:blur(0)}
+  91%,95%{opacity:0;transform:rotateX(78deg) translateY(-24px) scale(.94);filter:blur(5px)}
+  100%{opacity:0;transform:rotateX(-78deg) translateY(24px) scale(.94);filter:blur(5px)}
+}
+@keyframes educatorLabelGlow{
+  0%,12%,90%,100%{opacity:.18;letter-spacing:.3em}
+  20%,78%{opacity:1;letter-spacing:.22em}
+}
+@keyframes educatorMarkFlash{
+  0%,10%,92%,100%{filter:brightness(.8);box-shadow:0 0 0 1px #ffffffaa,0 0 0 #c9c0ff00}
+  22%,76%{filter:brightness(1.04);box-shadow:0 0 0 1px #ffffffaa,0 0 28px #9c8cff99}
+}
+@media(prefers-reduced-motion:reduce){
+  .educator-roll-content,.educator-powered,.educator-wordmark,.educator-program,.educator-caption{animation:none!important;opacity:1;transform:none;filter:none}
+}
+
 </style>
 </head>
 <body>
 <div class="top"><div class="brand"><span class="brand-mark">🧬</span> BIOKIMIA BIOMEDIK 4</div><small>MEDIA EVALUASI PRAKTIKUM</small></div>
 
 <section class="educator-banner" aria-label="Powered by ElevenLabs Educator Program">
-  <div class="educator-powered">POWERED BY</div>
-  <div class="educator-wordmark" aria-label="ElevenLabs">
-    <span class="educator-symbol" aria-hidden="true">Ⅱ</span>
-    <span class="educator-name">ElevenLabs</span>
+  <div class="educator-roll-stage">
+    <div class="educator-roll-content">
+      <div class="educator-powered">POWERED BY</div>
+      <div class="educator-wordmark" aria-label="ElevenLabs">
+        <span class="educator-symbol" aria-hidden="true">Ⅱ</span>
+        <span class="educator-name">ElevenLabs</span>
+      </div>
+      <div class="educator-program">EDUCATOR PROGRAM</div>
+      <div class="educator-caption">AI-powered learning experience</div>
+    </div>
   </div>
-  <div class="educator-program">EDUCATOR PROGRAM</div>
-  <div class="educator-caption">AI-powered learning experience</div>
 </section>
 <main class="wrap">
 <section class="hero"><div class="hero-content"><span class="eyebrow">Praktikum 3 · Sistem Endokrin</span><h1>Endocrine <span>Challenge</span></h1><p>Uji pemahaman tentang regulasi glukosa darah, kerja insulin dan glukagon, serta interpretasi pemeriksaan glukosa puasa dan setelah makan.</p><div class="meta"><span>✦ 20 soal pilihan ganda</span><span>◷ 5 menit</span><span>⌁ 3 tingkat kesulitan</span></div></div></section>
